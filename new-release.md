@@ -13,3 +13,5 @@ Steps in order:
 5. Prepare the changelog in a text file
 
 6. Use `dch -i` to update the `debian/changelog` file; then run `make deb` and finally `dput ppa:francesco-montorsi/cmonitor cmonitor_ ... `
+
+7. From this github project go to Code -> Release -> Draft new release
