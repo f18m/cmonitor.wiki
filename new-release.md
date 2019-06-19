@@ -9,3 +9,7 @@ Steps in order:
 3. From top-level folder run `make docker_image` to regen the docker image to push in the DockerHub with updated version number; then `docker login && make docker_push`
 
 4. From top-level folder run `make docker_image DOCKER_LATEST=1` to regen the docker image to push in the DockerHub with "latest" tag; then `docker login && make docker_push DOCKER_LATEST=1`
+
+5. Prepare the changelog in a text file
+
+6. Use `dch -i` to update the `debian/changelog` file; then run `make deb` and finally `dput ppa:francesco-montorsi/cmonitor cmonitor_ ... `
