@@ -31,7 +31,7 @@ docker login && make docker_push DOCKER_LATEST=1
 
 6. Prepare the changelog in a text file
 
-7. Use 
+7. From an Ubuntu/Debian machine run:
 
 ```
 dch -i  # to update the debian/changelog file
