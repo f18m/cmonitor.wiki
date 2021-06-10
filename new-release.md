@@ -6,7 +6,7 @@ Steps in order:
 ```
 $ make
 $ make -C examples regen_baremetal1
-$ make cmonitor_mustl
+$ make cmonitor_musl
 $ make -C examples regen_docker_collecting_baremetal_stats
 $ make -C examples regen_docker_userapp_to_monitor
 ```
