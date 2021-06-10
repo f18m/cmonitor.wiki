@@ -1,7 +1,7 @@
 # How to release a new version (and avoid to forget something)
 
 Steps in order:
-1. Regenerate example HTMLs: from top-level folder
+1. Regenerate example JSONs and HTMLs: from top-level folder
 
 ```
 $ make
@@ -9,6 +9,7 @@ $ make -C examples regen_baremetal1
 $ make cmonitor_musl
 $ make -C examples regen_docker_collecting_baremetal_stats
 $ make -C examples regen_docker_userapp_to_monitor
+$ make -C examples all 
 ```
 
 2. Bump versions in: `json2html/cmonitor_chart.py` and `Makefile`
