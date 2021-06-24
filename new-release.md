@@ -5,10 +5,10 @@ Steps in order:
 
 ```
 $ make
-$ make -C examples regen_baremetal1   # takes about 10min to run
 $ make cmonitor_musl
-$ make -C examples regen_docker_collecting_baremetal_stats
-$ make -C examples regen_docker_userapp
+$ make -C examples regen_baremetal1                           # takes about 10mins to run
+$ make -C examples regen_docker_collecting_baremetal_stats    # takes about 10mins to run
+$ make -C examples regen_docker_userapp                       # takes about 3mins to run
 $ make -C examples all 
 ```
 
