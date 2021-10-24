@@ -44,4 +44,4 @@ make deb
 dput ppa:francesco-montorsi/cmonitor cmonitor_ ... 
 ```
 
-9. From this github project go to Code -> Release -> Draft new release
+9. From this github project go to "Code -> Release -> Draft new release" and choose as new tag the version 1.X
