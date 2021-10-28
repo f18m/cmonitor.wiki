@@ -5,7 +5,7 @@ IMPORTANT: despite the presence of build steps below, the GCC compiler version u
 
 Steps in order:
 
-1. Bump versions in: `tools/chart/cmonitor_chart.py`,  `tools/statistics/cmonitor_statistics.py` and `Constants.mk`
+1. Bump versions in `Constants.mk`
 
 2. Regenerate example JSONs and HTMLs: from top-level folder
 
