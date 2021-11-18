@@ -10,8 +10,8 @@ Steps in order:
 2. Regenerate example JSONs and HTMLs: from top-level folder
 
 ```
-$ make
-$ make cmonitor_musl
+$ make -C collector
+$ make -C collector cmonitor_musl
 $ make -C examples regen_baremetal1                           # takes about 10mins to run
 $ make -C examples regen_docker_collecting_baremetal_stats    # takes about 10mins to run
 $ make -C examples regen_docker_userapp                       # takes about 3mins to run
