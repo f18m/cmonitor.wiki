@@ -14,7 +14,7 @@ $ make -C collector
 $ make -C collector cmonitor_musl
 $ make -C examples regen_baremetal1                              # takes about 10mins to run
 $ make -C examples regen_docker_collecting_baremetal_stats       # takes about 10mins to run
-$ make -C examples regen_docker_userapp_with_embedded_collector  # takes about ?? to run
+$ make -C examples regen_docker_userapp_with_embedded_collector  # takes about 7mins to run
 $ make -C examples regen_docker_userapp                          # takes about 3mins to run
 $ make -C examples all 
 ```
