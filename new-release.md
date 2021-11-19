@@ -52,7 +52,7 @@ then you can actually start the upload procedure:
 
 ```
 cd collector
-dch -i  # to update the debian/changelog file
+dch -i  # to update the debian/changelog file; make sure to remove UNRELEASED word and replace with 'bionic'
 make deb
 dput ppa:francesco-montorsi/cmonitor cmonitor_ ... 
 ```
