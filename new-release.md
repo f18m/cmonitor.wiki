@@ -37,7 +37,18 @@ docker login && make docker_push DOCKER_LATEST=1
 
 6. Prepare the changelog in a text file
 
-7. From an Ubuntu/Debian machine, from a non-root user account, run:
+7. From an Ubuntu/Debian machine, from a non-root user account, setup all required tools and keys:
+
+```
+apt install debhelper devscripts
+
+# import GPG key required later on
+# see https://unix.stackexchange.com/questions/184947/how-to-import-secret-gpg-key-copied-from-one-machine-to-another
+gpg --import private-key-stored-in-safe-place.key 
+gpg --edit-key {KEY} trust quit # choose 5
+```
+
+then you can actually start the upload procedure:
 
 ```
 cd collector
