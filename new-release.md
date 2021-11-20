@@ -57,4 +57,6 @@ make deb_source_pkg_for_upload    # upload a source-only package that Ubuntu PPA
 dput ppa:francesco-montorsi/cmonitor cmonitor_ ... 
 ```
 
+Finally go to the PPA page, choose "View package details" and choose "Copy package" to copy the binaries of the package released for "Bionic" to all other distributions. From a quick test it looks like the binary is compatible will all Ubuntu versions without the need to rebuild it on each distribution!
+
 9. From this github project go to "Code -> Release -> Draft new release" and choose as new tag the version 1.X
