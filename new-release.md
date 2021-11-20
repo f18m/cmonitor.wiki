@@ -51,9 +51,9 @@ gpg --edit-key {KEY} trust quit # choose 5
 then you can actually start the upload procedure:
 
 ```
-cd collector
-dch -i --distribution bionic --controlmaint  # to update the debian/changelog file following very strict Debian rules
-make deb
+make deb_new_changelog     # to update the debian/changelog file following very strict Debian rules
+make deb_local_test        # try building the binary pkg locally for test
+make deb_source_pkg_for_upload    # upload a source-only package that Ubuntu PPA will build itself
 dput ppa:francesco-montorsi/cmonitor cmonitor_ ... 
 ```
 
