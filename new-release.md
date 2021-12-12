@@ -54,6 +54,7 @@ then you can actually start the upload procedure:
 make deb_new_changelog     # to update the debian/changelog file following very strict Debian rules
 make deb_local_test        # try building the binary pkg locally for test
 make deb_source_pkg_for_upload    # upload a source-only package that Ubuntu PPA will build itself
+cd ..
 dput ppa:francesco-montorsi/cmonitor cmonitor_ ... 
 ```
 
