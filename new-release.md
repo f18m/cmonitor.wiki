@@ -35,9 +35,11 @@ make docker_image DOCKER_LATEST=1 # to regen the docker image to push in the Doc
 docker login && make docker_push DOCKER_LATEST=1
 ```
 
-6. Prepare the changelog in a text file
+6. Log on COPR page https://copr.fedorainfracloud.org/coprs/f18m/cmonitor/packages/ and then click "Rebuild" next to both packages "cmonitor-collector" and "cmonitor-tools". The integration where COPR will rebuild the RPMs on every single checkin has been disabled because that means removing from the RPM repo any release that was done roughly more than 10 checkins ago. The reason is that, despite the COPR build page showing a long history, the actual RPM repository contains only the last 10 builds or so (check e.g. https://download.copr.fedorainfracloud.org/results/f18m/cmonitor/epel-7-x86_64/). 
 
-7. From an Ubuntu/Debian machine, from a non-root user account, setup all required tools and keys:
+7. Prepare the changelog in a text file
+
+8. From an Ubuntu/Debian machine, from a non-root user account, setup all required tools and keys:
 
 ```
 apt install debhelper devscripts
