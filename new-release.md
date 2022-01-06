@@ -19,7 +19,7 @@ $ make -C examples regen_docker_userapp                          # takes about 3
 $ make -C examples all 
 ```
 
-3. Git push. This automatically triggers the regeneration of RPM packages for Centos/Fedora in COPR repo.
+3. Git push.
 
 4. From top-level folder run 
 
