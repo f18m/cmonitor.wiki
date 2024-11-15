@@ -10,3 +10,4 @@ Links to external Repositories:
 
 * [COPR page](https://copr.fedorainfracloud.org/coprs/f18m/cmonitor/)
 * [Docker Hub](https://hub.docker.com/r/f18m/cmonitor)
+* [PPA page](https://launchpad.net/~francesco-montorsi/+archive/ubuntu/cmonitor)
