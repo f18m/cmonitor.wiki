@@ -31,14 +31,15 @@ docker login && make docker_push DOCKER_LATEST=1
 
 6. Prepare the changelog in a text file
 
-7. From an Ubuntu/Debian machine, from a non-root user account, setup all required tools and keys:
+7. From an Ubuntu/Debian machine, from a non-root user account, setup all required tools and keys.
+About keys please see [online guides](https://unix.stackexchange.com/questions/184947/how-to-import-secret-gpg-key-copied-from-one-machine-to-another) to help with GPG setup.
 
 ```
 apt install debhelper devscripts
 
 # import GPG key required later on
-# see https://unix.stackexchange.com/questions/184947/how-to-import-secret-gpg-key-copied-from-one-machine-to-another
 gpg --import private-key-stored-in-safe-place.key 
+gpg --list-keys
 gpg --edit-key {KEY} trust quit # choose 5
 ```
 
