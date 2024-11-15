@@ -40,7 +40,7 @@ apt install debhelper devscripts
 # import GPG key required later on
 gpg --import private-key-stored-in-safe-place.key 
 gpg --list-keys
-gpg --edit-key {KEY} trust quit # choose 5
+gpg --edit-key {KEY HEX CODE PRINTED BY PREVIOUS COMMAND} trust quit # choose 5
 ```
 
 then you can actually start the upload procedure:
