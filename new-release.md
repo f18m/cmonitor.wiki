@@ -72,7 +72,7 @@ cd ..
 dput ppa:francesco-montorsi/cmonitor cmonitor_ ... 
 ```
 
-Finally go to the PPA page, choose "View package details" and choose "Copy package" to copy the binaries of the package released for "Bionic" to all other distributions. From a quick test it looks like the binary is compatible will all Ubuntu versions without the need to rebuild it on each distribution!
+Finally go to the [PPA page](https://launchpad.net/~francesco-montorsi/+archive/ubuntu/cmonitor), choose "View package details" and choose "Copy package" to copy the binaries of the package released for "Bionic" to all other distributions. From a quick test it looks like the binary is compatible will all Ubuntu versions without the need to rebuild it on each distribution!
 
 
 ## Final Steps
