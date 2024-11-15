@@ -82,4 +82,4 @@ Finally go to the [PPA page](https://launchpad.net/~francesco-montorsi/+archive/
 
 ## Final Steps
 
-1. From this github project go to "Code -> Release -> Draft new release" and choose as new tag the version 1.X
+1. go to [Releases page](https://github.com/f18m/cmonitor/releases) and hit "Draft new release" and choose as new tag the version 1.X
