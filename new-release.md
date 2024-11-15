@@ -13,6 +13,7 @@ But they do not require any specific Linux distro/flavor.
 2. Regenerate example JSONs and HTMLs: from top-level folder
 
 ```
+make conan_install
 make -C collector PROMETHEUS_SUPPORT=1
 make -C collector cmonitor_musl
 make -C examples regen_all_example_jsons    # takes about 20minutes to complete
