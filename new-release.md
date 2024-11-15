@@ -16,6 +16,7 @@ But they do not require any specific Linux distro/flavor.
 make conan_install
 make -C collector PROMETHEUS_SUPPORT=1
 make -C collector cmonitor_musl
+make docker_image # the docker image will be used to regen examples
 make -C examples regen_all_example_jsons    # takes about 20minutes to complete
 make -C examples all 
 ```
